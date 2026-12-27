@@ -1,0 +1,58 @@
+# Independent Chick-fil-A menu guide
+
+> An independent, honest guide to the Chick-fil-A menu. Typical US prices, calories and protein for every Chick-fil-A menu item, last checked December 27, 2026. Independent; not affiliated with Chick-fil-A.
+
+Key facts (as of December 27, 2026):
+- Chicken Sandwich: $5.19–$5.49, 420 calories, 29 g protein
+- Nuggets: 8 ct $5.25–$5.79, 12 ct $7.19–$7.55, 30 ct $17.95–$18.59
+- Grilled Nuggets 12 ct: 200 calories, 38 g protein
+- Waffle Fries (medium): $2.59–$3.09, 420 calories
+- Breakfast ends 10:30 AM; restaurants are closed on Sundays.
+- New: Spicy Chick-fil-A Sauce, permanent from November 16, 2026.
+- A meal (entrée + medium side + medium drink) adds about $4.00–$4.30.
+
+Machine-readable data: https://chick-fil-a-menu.github.io/data/menu.json
+Methodology: https://chick-fil-a-menu.github.io/methodology/
+
+## Pages
+- [Chick-fil-A Menu With Prices & Pictures (2027)](https://chick-fil-a-menu.github.io/): The full Chick-fil-A menu with 2027 prices, calories and pictures: breakfast, sandwiches, nuggets, sides, drinks and treats.
+- [Chick-fil-A Breakfast Menu With Prices (2027)](https://chick-fil-a-menu.github.io/breakfast/): Chick-fil-A breakfast menu with prices and calories: Chicken Biscuit, Chick-n-Minis, Egg White Grill, burrito and bowl.
+- [Chick-fil-A Sandwiches: All 6 With Prices](https://chick-fil-a-menu.github.io/sandwiches/): Every Chick-fil-A sandwich with price and calories: original, spicy, Deluxe, Spicy Deluxe, grilled and the Grilled Club.
+- [Chick-fil-A Nuggets Price: 5, 8, 12 & 30 Count](https://chick-fil-a-menu.github.io/nuggets-strips/): Chick-fil-A nuggets price for 5, 8, 12 and 30 count, plus grilled nuggets, Chick-n-Strips and the price per nugget.
+- [Chick-fil-A Salads: Menu, Prices & Calories](https://chick-fil-a-menu.github.io/salads-wraps/): Chick-fil-A salads compared: Cobb, Market, Spicy Southwest and side salad, with prices, calories and dressings.
+- [Chick-fil-A Sides: Fries, Mac & Cheese, Soup](https://chick-fil-a-menu.github.io/sides/): Every Chick-fil-A side with price and calories: waffle fries, mac and cheese, fruit cup, chicken noodle soup and more.
+- [Chick-fil-A Kids Meal: Price & What’s Included](https://chick-fil-a-menu.github.io/kids-meals/): Chick-fil-A kids meal prices and options: nuggets, grilled nuggets, strips or mac and cheese, with a side, drink and treat.
+- [Chick-fil-A Milkshakes & Desserts: Prices](https://chick-fil-a-menu.github.io/treats/): Chick-fil-A milkshake flavors and prices, plus the brownie, cookie and Icedream, with calories for every treat.
+- [Chick-fil-A Drinks Menu: Lemonade, Tea, Coffee](https://chick-fil-a-menu.github.io/drinks/): Chick-fil-A drinks with prices: lemonade, Diet Lemonade, Sunjoy, sweet tea, coffee and Frosted Coffee, with sizes.
+- [Chick-fil-A Sauces: All 9 Ranked, With Calories](https://chick-fil-a-menu.github.io/sauces/): All 9 Chick-fil-A sauces ranked, with calories per cup, the salad dressings, and whether sauces are free.
+- [Chick-fil-A Catering Menu & Tray Prices (2027)](https://chick-fil-a-menu.github.io/catering/): Chick-fil-A catering menu with tray prices: nuggets, strips, Chick-n-Minis, fruit, salad and mac and cheese trays.
+- [Chick-fil-A Meal Prices: Is the Combo Worth It?](https://chick-fil-a-menu.github.io/meals/): Chick-fil-A meal prices for every entrée, and exactly how much you save versus ordering the entrée, medium fries and drink separately.
+- [Chick-fil-A Hours: What Time Does It Close?](https://chick-fil-a-menu.github.io/hours/): Chick-fil-A hours: most restaurants are open 6:30 AM to 10 PM, Monday to Saturday, and closed every Sunday.
+- [Healthiest Chick-fil-A Orders: High Protein](https://chick-fil-a-menu.github.io/guides/healthy-high-protein/): The healthiest Chick-fil-A orders ranked by protein per calorie, plus easy swaps that cut calories without losing protein.
+- [Cheapest Things at Chick-fil-A (Best Value)](https://chick-fil-a-menu.github.io/guides/cheapest-items/): The cheapest items at Chick-fil-A in 2027, and the best-value orders ranked by price per nugget and protein per dollar.
+- [Chick-fil-A Gluten Free & Allergen Guide](https://chick-fil-a-menu.github.io/guides/allergens-gluten-free/): What is gluten free at Chick-fil-A, how the gluten-free bun works, peanut oil facts and vegetarian options.
+- [Chick-fil-A Secret Menu: 9 Orders That Work](https://chick-fil-a-menu.github.io/guides/order-hacks/): There is no official Chick-fil-A secret menu, but these 9 real customizations work at any restaurant.
+- [New Chick-fil-A Menu Items & Seasonal Menu](https://chick-fil-a-menu.github.io/guides/new-seasonal/): New Chick-fil-A menu items and the seasonal calendar: fall menu, peppermint milkshake, peach shake and Valentine’s trays.
+- [Chick-fil-A Nutrition: Calories for Every Item](https://chick-fil-a-menu.github.io/nutrition/): Chick-fil-A nutrition facts: calories and protein for every menu item and size, from nuggets to milkshakes, in clear tables.
+- [Chick-fil-A Calorie & Nutrition Calculator](https://chick-fil-a-menu.github.io/tools/meal-builder/): Free Chick-fil-A calorie and nutrition calculator: add items and see total calories, protein and price instantly. No sign-up.
+- [Chick-fil-A Chicken Biscuit: Price, Calories & Hours](https://chick-fil-a-menu.github.io/item/chicken-biscuit/): Chick-fil-A Chicken Biscuit costs about $3.79–$5.65 and has 460 calories. When you can get it, what is in it and the spicy version.
+- [Chick-fil-A Chick-n-Minis: Price, Calories & Count](https://chick-fil-a-menu.github.io/item/chick-n-minis/): Chick-n-Minis cost about $4.65–$6.49 for 4 and $12.09 for 10. Calories, what they are and why they disappear at 10:30.
+- [Chick-fil-A Egg White Grill: Calories, Protein & Price](https://chick-fil-a-menu.github.io/item/egg-white-grill/): Egg White Grill at Chick-fil-A: about 300 calories and 27 g protein for $5.09–$6.69. The healthiest breakfast on the menu, explained.
+- [Chick-fil-A Chicken Sandwich: Price & Calories](https://chick-fil-a-menu.github.io/item/chicken-sandwich/): The Chick-fil-A Chicken Sandwich costs about $5.19–$5.49 and has 420 calories. Ingredients, protein and easy custom orders.
+- [Chick-fil-A Deluxe Sandwich: Price & Calories](https://chick-fil-a-menu.github.io/item/deluxe-sandwich/): The Chick-fil-A Deluxe Sandwich: price, calories, protein, what is on it and whether it beats the original sandwich.
+- [Chick-fil-A Spicy Chicken Sandwich: Price & Calories](https://chick-fil-a-menu.github.io/item/spicy-chicken-sandwich/): Chick-fil-A Spicy Chicken Sandwich price (about $5.59–$5.79), calories, how hot it really is and how it compares with the Spicy Deluxe.
+- [Chick-fil-A Spicy Deluxe Chicken Sandwich: Price](https://chick-fil-a-menu.github.io/item/spicy-deluxe-sandwich/): Spicy Deluxe at Chick-fil-A: about $6.19–$6.59, 540 calories. Spicy fillet, Pepper Jack, lettuce and tomato, plus the best sauce to pair.
+- [Chick-fil-A Grilled Chicken Sandwich: Price & Calories](https://chick-fil-a-menu.github.io/item/grilled-chicken-sandwich/): Grilled Chicken Sandwich at Chick-fil-A costs about $6.49–$6.75 with only 390 calories and 28 g protein. Ingredients and best swaps.
+- [Chick-fil-A Nuggets: Price, Calories & Sizes](https://chick-fil-a-menu.github.io/item/nuggets/): Chick-fil-A nuggets price, calories and protein for 5, 8, 12 and 30 count, with the cost of each nugget so you can pick the best-value size.
+- [Chick-fil-A Grilled Nuggets: Calories, Protein & Price](https://chick-fil-a-menu.github.io/item/grilled-nuggets/): Grilled nuggets at Chick-fil-A have just 130 calories and 25 g protein per 8-count, for about $5.99–$6.09. Every size compared.
+- [Chick-fil-A Chicken Strips: Price, Calories, Sizes](https://chick-fil-a-menu.github.io/item/chick-n-strips/): Chick-fil-A Chick-n-Strips cost about $5.49–$5.55 for 3 and $6.29–$6.99 for 4. Calories, protein and strips vs nuggets.
+- [Chick-fil-A Cool Wrap: Price, Calories & Protein](https://chick-fil-a-menu.github.io/item/cool-wrap/): The Chick-fil-A Grilled Cool Wrap: price, calories, protein, what is inside and how to make it lighter.
+- [Chick-fil-A Cobb Salad: Price, Calories & Ingredients](https://chick-fil-a-menu.github.io/item/cobb-salad/): Chick-fil-A Cobb Salad costs about $9.49–$11.29 and has about 830 calories with dressing. Ingredients, protein and how to cut it down.
+- [Chick-fil-A Fries: Sizes, Price & Calories](https://chick-fil-a-menu.github.io/item/waffle-fries/): Chick-fil-A waffle fries by size: small, medium and large prices and calories, plus the oil they are cooked in.
+- [Chick-fil-A Mac and Cheese: Sizes, Calories](https://chick-fil-a-menu.github.io/item/mac-and-cheese/): Chick-fil-A mac and cheese sizes, prices and calories for small and medium, plus what it is made with.
+- [Chick-fil-A Frosted Lemonade: Price, Calories & Flavors](https://chick-fil-a-menu.github.io/item/frosted-lemonade/): Chick-fil-A Frosted Lemonade: price, calories, what is in it and how it compares with a milkshake.
+- [Chick-fil-A Canada: Menu, Prices & All 31 Locations](https://chick-fil-a-menu.github.io/chick-fil-a-canada/): Chick-fil-A in Canada: all 31 restaurants by city, the Canadian menu, typical prices in CAD, the halal answer and Sunday closures.
+- [Chick-fil-A UK: All 6 Locations, Menu & Prices](https://chick-fil-a-menu.github.io/chick-fil-a-uk/): Chick-fil-A in the UK: all 6 restaurants (Leeds, London, Liverpool, Scotland, Northern Ireland), the UK menu and typical prices in pounds.
+- [Chick-fil-A Breakfast Hours: When Does It End?](https://chick-fil-a-menu.github.io/breakfast-hours/): Chick-fil-A breakfast hours: served from opening, about 6:30 AM, until 10:30 AM, Monday to Saturday. No breakfast on Sundays.
+- [Chick-fil-A Holiday Hours 2027: Open or Closed?](https://chick-fil-a-menu.github.io/holiday-hours/): Chick-fil-A holiday hours for 2027: closed Thanksgiving, Christmas and every Sunday; open Labor Day, Black Friday and New Year’s.
+- [Chick-fil-A Guides: Healthy, Cheap, Allergens, Hacks](https://chick-fil-a-menu.github.io/guides/): Practical Chick-fil-A guides: healthiest orders, cheapest items, gluten-free info, secret menu orders and what is new.

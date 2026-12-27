@@ -1,0 +1,1470 @@
+{
+ "source": "Independent Chick-fil-A menu guide",
+ "url": "https://chick-fil-a-menu.github.io/",
+ "pricesChecked": "2026-12-27",
+ "currency": "USD",
+ "note": "Typical US pickup price ranges [low, high]. Calories/protein per stated size. Not affiliated with Chick-fil-A.",
+ "items": [
+  {
+   "slug": "chicken-biscuit",
+   "name": "Chicken Biscuit",
+   "category": "Breakfast",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/item/chicken-biscuit/",
+   "sizes": [
+    {
+     "size": "1 biscuit",
+     "priceLow": 3.79,
+     "priceHigh": 5.65,
+     "calories": 460,
+     "proteinG": 19
+    }
+   ]
+  },
+  {
+   "slug": "spicy-chicken-biscuit",
+   "name": "Spicy Chicken Biscuit",
+   "category": "Breakfast",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/breakfast/#spicy-chicken-biscuit",
+   "sizes": [
+    {
+     "size": "1 biscuit",
+     "priceLow": 3.99,
+     "priceHigh": 5.29,
+     "calories": 450,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "chick-n-minis",
+   "name": "Chick-n-Minis",
+   "category": "Breakfast",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/item/chick-n-minis/",
+   "sizes": [
+    {
+     "size": "4 ct",
+     "priceLow": 4.65,
+     "priceHigh": 6.49,
+     "calories": 360,
+     "proteinG": 19
+    },
+    {
+     "size": "10 ct",
+     "priceLow": 12.09,
+     "priceHigh": 12.09,
+     "calories": 900,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "egg-white-grill",
+   "name": "Egg White Grill",
+   "category": "Breakfast",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/item/egg-white-grill/",
+   "sizes": [
+    {
+     "size": "1 sandwich",
+     "priceLow": 5.09,
+     "priceHigh": 6.69,
+     "calories": 300,
+     "proteinG": 27
+    }
+   ]
+  },
+  {
+   "slug": "chicken-egg-cheese-biscuit",
+   "name": "Chicken, Egg & Cheese Biscuit",
+   "category": "Breakfast",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/breakfast/#chicken-egg-cheese-biscuit",
+   "sizes": [
+    {
+     "size": "1 biscuit",
+     "priceLow": 4.69,
+     "priceHigh": 6.39,
+     "calories": 550,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "bacon-egg-cheese-biscuit",
+   "name": "Bacon, Egg & Cheese Biscuit",
+   "category": "Breakfast",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/breakfast/#bacon-egg-cheese-biscuit",
+   "sizes": [
+    {
+     "size": "1 biscuit",
+     "priceLow": 4.09,
+     "priceHigh": 5.49,
+     "calories": 420,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "sausage-egg-cheese-biscuit",
+   "name": "Sausage, Egg & Cheese Biscuit",
+   "category": "Breakfast",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/breakfast/#sausage-egg-cheese-biscuit",
+   "sizes": [
+    {
+     "size": "1 biscuit",
+     "priceLow": 4.09,
+     "priceHigh": 5.39,
+     "calories": 620,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "chicken-egg-cheese-muffin",
+   "name": "Chicken, Egg & Cheese Muffin",
+   "category": "Breakfast",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/breakfast/#chicken-egg-cheese-muffin",
+   "sizes": [
+    {
+     "size": "1 muffin",
+     "priceLow": 4.89,
+     "priceHigh": 6.65,
+     "calories": 410,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "sausage-egg-cheese-muffin",
+   "name": "Sausage, Egg & Cheese Muffin",
+   "category": "Breakfast",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/breakfast/#sausage-egg-cheese-muffin",
+   "sizes": [
+    {
+     "size": "1 muffin",
+     "priceLow": 4.29,
+     "priceHigh": 5.65,
+     "calories": 490,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "hash-brown-scramble-burrito",
+   "name": "Hash Brown Scramble Burrito",
+   "category": "Breakfast",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/breakfast/#hash-brown-scramble-burrito",
+   "sizes": [
+    {
+     "size": "1 burrito",
+     "priceLow": 5.09,
+     "priceHigh": 6.69,
+     "calories": 700,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "hash-brown-scramble-bowl",
+   "name": "Hash Brown Scramble Bowl",
+   "category": "Breakfast",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/breakfast/#hash-brown-scramble-bowl",
+   "sizes": [
+    {
+     "size": "1 bowl",
+     "priceLow": 5.09,
+     "priceHigh": 6.59,
+     "calories": 470,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "hash-browns",
+   "name": "Hash Browns",
+   "category": "Breakfast",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/breakfast/#hash-browns",
+   "sizes": [
+    {
+     "size": "Small",
+     "priceLow": 1.69,
+     "priceHigh": 2.19,
+     "calories": 270,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "chicken-sandwich",
+   "name": "Chick-fil-A Chicken Sandwich",
+   "category": "Chicken Sandwiches",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/item/chicken-sandwich/",
+   "sizes": [
+    {
+     "size": "Sandwich",
+     "priceLow": 5.19,
+     "priceHigh": 5.49,
+     "calories": 420,
+     "proteinG": 29
+    }
+   ]
+  },
+  {
+   "slug": "deluxe-sandwich",
+   "name": "Deluxe Sandwich",
+   "category": "Chicken Sandwiches",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/item/deluxe-sandwich/",
+   "sizes": [
+    {
+     "size": "Sandwich",
+     "priceLow": 5.99,
+     "priceHigh": 6.19,
+     "calories": 490,
+     "proteinG": 31
+    }
+   ]
+  },
+  {
+   "slug": "spicy-chicken-sandwich",
+   "name": "Spicy Chicken Sandwich",
+   "category": "Chicken Sandwiches",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/item/spicy-chicken-sandwich/",
+   "sizes": [
+    {
+     "size": "Sandwich",
+     "priceLow": 5.59,
+     "priceHigh": 5.79,
+     "calories": 450,
+     "proteinG": 28
+    }
+   ]
+  },
+  {
+   "slug": "spicy-deluxe-sandwich",
+   "name": "Spicy Deluxe Sandwich",
+   "category": "Chicken Sandwiches",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/item/spicy-deluxe-sandwich/",
+   "sizes": [
+    {
+     "size": "Sandwich",
+     "priceLow": 6.19,
+     "priceHigh": 6.59,
+     "calories": 540,
+     "proteinG": 32
+    }
+   ]
+  },
+  {
+   "slug": "grilled-chicken-sandwich",
+   "name": "Grilled Chicken Sandwich",
+   "category": "Chicken Sandwiches",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/item/grilled-chicken-sandwich/",
+   "sizes": [
+    {
+     "size": "Sandwich",
+     "priceLow": 6.49,
+     "priceHigh": 6.75,
+     "calories": 390,
+     "proteinG": 28
+    }
+   ]
+  },
+  {
+   "slug": "grilled-chicken-club",
+   "name": "Grilled Chicken Club",
+   "category": "Chicken Sandwiches",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/sandwiches/#grilled-chicken-club",
+   "sizes": [
+    {
+     "size": "Sandwich",
+     "priceLow": 8.19,
+     "priceHigh": 8.59,
+     "calories": 520,
+     "proteinG": 38
+    }
+   ]
+  },
+  {
+   "slug": "nuggets",
+   "name": "Chick-fil-A Nuggets",
+   "category": "Nuggets & Strips",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/item/nuggets/",
+   "sizes": [
+    {
+     "size": "5 ct",
+     "priceLow": 3.35,
+     "priceHigh": 4.19,
+     "calories": 160,
+     "proteinG": 17
+    },
+    {
+     "size": "8 ct",
+     "priceLow": 5.25,
+     "priceHigh": 5.79,
+     "calories": 250,
+     "proteinG": 27
+    },
+    {
+     "size": "12 ct",
+     "priceLow": 7.19,
+     "priceHigh": 7.55,
+     "calories": 380,
+     "proteinG": 40
+    },
+    {
+     "size": "30 ct",
+     "priceLow": 17.95,
+     "priceHigh": 18.59,
+     "calories": 950,
+     "proteinG": 100
+    }
+   ]
+  },
+  {
+   "slug": "grilled-nuggets",
+   "name": "Grilled Nuggets",
+   "category": "Nuggets & Strips",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/item/grilled-nuggets/",
+   "sizes": [
+    {
+     "size": "5 ct",
+     "priceLow": 3.85,
+     "priceHigh": 3.85,
+     "calories": 80,
+     "proteinG": 16
+    },
+    {
+     "size": "8 ct",
+     "priceLow": 5.99,
+     "priceHigh": 6.09,
+     "calories": 130,
+     "proteinG": 25
+    },
+    {
+     "size": "12 ct",
+     "priceLow": 8.39,
+     "priceHigh": 8.59,
+     "calories": 200,
+     "proteinG": 38
+    },
+    {
+     "size": "30 ct",
+     "priceLow": 21.45,
+     "priceHigh": 21.45,
+     "calories": 510,
+     "proteinG": 95
+    }
+   ]
+  },
+  {
+   "slug": "chick-n-strips",
+   "name": "Chick-n-Strips",
+   "category": "Nuggets & Strips",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/item/chick-n-strips/",
+   "sizes": [
+    {
+     "size": "2 ct",
+     "priceLow": 3.75,
+     "priceHigh": 3.75,
+     "calories": 200,
+     "proteinG": null
+    },
+    {
+     "size": "3 ct",
+     "priceLow": 5.49,
+     "priceHigh": 5.55,
+     "calories": 310,
+     "proteinG": 29
+    },
+    {
+     "size": "4 ct",
+     "priceLow": 6.29,
+     "priceHigh": 6.99,
+     "calories": 410,
+     "proteinG": 39
+    }
+   ]
+  },
+  {
+   "slug": "cool-wrap",
+   "name": "Grilled Cool Wrap",
+   "category": "Salads & Wraps",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/item/cool-wrap/",
+   "sizes": [
+    {
+     "size": "Wrap",
+     "priceLow": 8.29,
+     "priceHigh": 9.07,
+     "calories": 660,
+     "proteinG": 42
+    }
+   ]
+  },
+  {
+   "slug": "cobb-salad",
+   "name": "Cobb Salad",
+   "category": "Salads & Wraps",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/item/cobb-salad/",
+   "sizes": [
+    {
+     "size": "Entrée",
+     "priceLow": 9.49,
+     "priceHigh": 11.29,
+     "calories": 830,
+     "proteinG": 40
+    }
+   ]
+  },
+  {
+   "slug": "market-salad",
+   "name": "Market Salad",
+   "category": "Salads & Wraps",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/salads-wraps/#market-salad",
+   "sizes": [
+    {
+     "size": "Entrée",
+     "priceLow": 9.49,
+     "priceHigh": 11.29,
+     "calories": 550,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "spicy-southwest-salad",
+   "name": "Spicy Southwest Salad",
+   "category": "Salads & Wraps",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/salads-wraps/#spicy-southwest-salad",
+   "sizes": [
+    {
+     "size": "Entrée",
+     "priceLow": 9.49,
+     "priceHigh": 11.39,
+     "calories": 680,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "waffle-fries",
+   "name": "Waffle Potato Fries",
+   "category": "Sides",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/item/waffle-fries/",
+   "sizes": [
+    {
+     "size": "Small",
+     "priceLow": 2.19,
+     "priceHigh": 2.55,
+     "calories": 320,
+     "proteinG": 4
+    },
+    {
+     "size": "Medium",
+     "priceLow": 2.59,
+     "priceHigh": 3.09,
+     "calories": 420,
+     "proteinG": 5
+    },
+    {
+     "size": "Large",
+     "priceLow": 2.99,
+     "priceHigh": 3.65,
+     "calories": 600,
+     "proteinG": 6
+    }
+   ]
+  },
+  {
+   "slug": "mac-and-cheese",
+   "name": "Mac & Cheese",
+   "category": "Sides",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/item/mac-and-cheese/",
+   "sizes": [
+    {
+     "size": "Small",
+     "priceLow": 3.15,
+     "priceHigh": 3.49,
+     "calories": 270,
+     "proteinG": 11
+    },
+    {
+     "size": "Medium",
+     "priceLow": 4.25,
+     "priceHigh": 4.95,
+     "calories": 450,
+     "proteinG": 19
+    },
+    {
+     "size": "Large",
+     "priceLow": 7.89,
+     "priceHigh": 8.29,
+     "calories": 840,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "fruit-cup",
+   "name": "Fruit Cup",
+   "category": "Sides",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/sides/#fruit-cup",
+   "sizes": [
+    {
+     "size": "Small",
+     "priceLow": 2.75,
+     "priceHigh": 3.29,
+     "calories": 50,
+     "proteinG": null
+    },
+    {
+     "size": "Medium",
+     "priceLow": 4.25,
+     "priceHigh": 4.85,
+     "calories": 70,
+     "proteinG": null
+    },
+    {
+     "size": "Large",
+     "priceLow": 5.85,
+     "priceHigh": 6.19,
+     "calories": 120,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "side-salad",
+   "name": "Side Salad",
+   "category": "Sides",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/sides/#side-salad",
+   "sizes": [
+    {
+     "size": "Side",
+     "priceLow": 3.49,
+     "priceHigh": 4.29,
+     "calories": 160,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "kale-crunch-side",
+   "name": "Kale Crunch Side",
+   "category": "Sides",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/sides/#kale-crunch-side",
+   "sizes": [
+    {
+     "size": "Side",
+     "priceLow": 2.35,
+     "priceHigh": 4.25,
+     "calories": 170,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "chicken-noodle-soup",
+   "name": "Chicken Noodle Soup",
+   "category": "Sides",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/sides/#chicken-noodle-soup",
+   "sizes": [
+    {
+     "size": "Cup",
+     "priceLow": 3.89,
+     "priceHigh": 4.55,
+     "calories": 170,
+     "proteinG": null
+    },
+    {
+     "size": "Bowl",
+     "priceLow": 6.09,
+     "priceHigh": 6.25,
+     "calories": null,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "waffle-potato-chips",
+   "name": "Waffle Potato Chips",
+   "category": "Sides",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/sides/#waffle-potato-chips",
+   "sizes": [
+    {
+     "size": "Bag",
+     "priceLow": 2.15,
+     "priceHigh": 2.19,
+     "calories": 220,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "berry-parfait",
+   "name": "Berry Parfait",
+   "category": "Sides",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/sides/#berry-parfait",
+   "sizes": [
+    {
+     "size": "Cup",
+     "priceLow": 4.89,
+     "priceHigh": 4.99,
+     "calories": 270,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "kids-nuggets-meal",
+   "name": "Nuggets Kid's Meal",
+   "category": "Kids Meals",
+   "status": "core",
+   "note": "5 ct nuggets with a kid's side, kid's drink and a treat or toy.",
+   "url": "https://chick-fil-a-menu.github.io/kids-meals/#kids-nuggets-meal",
+   "sizes": [
+    {
+     "size": "Kid's meal",
+     "priceLow": 5.25,
+     "priceHigh": 6.39,
+     "calories": 160,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "kids-grilled-nuggets-meal",
+   "name": "Grilled Nuggets Kid's Meal",
+   "category": "Kids Meals",
+   "status": "core",
+   "note": "5 ct grilled nuggets with a kid's side and drink.",
+   "url": "https://chick-fil-a-menu.github.io/kids-meals/#kids-grilled-nuggets-meal",
+   "sizes": [
+    {
+     "size": "Kid's meal",
+     "priceLow": 5.59,
+     "priceHigh": 6.89,
+     "calories": 80,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "kids-strips-meal",
+   "name": "Chick-n-Strips Kid's Meal",
+   "category": "Kids Meals",
+   "status": "core",
+   "note": "2 ct strips with a kid's side and drink.",
+   "url": "https://chick-fil-a-menu.github.io/kids-meals/#kids-strips-meal",
+   "sizes": [
+    {
+     "size": "Kid's meal",
+     "priceLow": 5.49,
+     "priceHigh": 6.85,
+     "calories": 200,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "kids-mac-meal",
+   "name": "Mac & Cheese Kid's Meal",
+   "category": "Kids Meals",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/kids-meals/#kids-mac-meal",
+   "sizes": [
+    {
+     "size": "Kid's meal",
+     "priceLow": 6.89,
+     "priceHigh": 6.89,
+     "calories": null,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "chocolate-chunk-cookie",
+   "name": "Chocolate Chunk Cookie",
+   "category": "Treats & Milkshakes",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/treats/#chocolate-chunk-cookie",
+   "sizes": [
+    {
+     "size": "1 cookie",
+     "priceLow": 1.79,
+     "priceHigh": 1.89,
+     "calories": 370,
+     "proteinG": null
+    },
+    {
+     "size": "6 pack",
+     "priceLow": 10.09,
+     "priceHigh": 10.09,
+     "calories": null,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "chocolate-fudge-brownie",
+   "name": "Chocolate Fudge Brownie",
+   "category": "Treats & Milkshakes",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/treats/#chocolate-fudge-brownie",
+   "sizes": [
+    {
+     "size": "1 brownie",
+     "priceLow": 2.26,
+     "priceHigh": 2.29,
+     "calories": 370,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "icedream-cone",
+   "name": "Icedream Cone",
+   "category": "Treats & Milkshakes",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/treats/#icedream-cone",
+   "sizes": [
+    {
+     "size": "Cone",
+     "priceLow": 1.39,
+     "priceHigh": 1.89,
+     "calories": 180,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "icedream-cup",
+   "name": "Icedream Cup",
+   "category": "Treats & Milkshakes",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/treats/#icedream-cup",
+   "sizes": [
+    {
+     "size": "Cup",
+     "priceLow": 1.58,
+     "priceHigh": 1.59,
+     "calories": 140,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "cookies-cream-milkshake",
+   "name": "Cookies & Cream Milkshake",
+   "category": "Treats & Milkshakes",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/treats/#cookies-cream-milkshake",
+   "sizes": [
+    {
+     "size": "Small",
+     "priceLow": 4.85,
+     "priceHigh": 4.89,
+     "calories": 630,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "chocolate-milkshake",
+   "name": "Chocolate Milkshake",
+   "category": "Treats & Milkshakes",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/treats/#chocolate-milkshake",
+   "sizes": [
+    {
+     "size": "Small",
+     "priceLow": 4.45,
+     "priceHigh": 4.89,
+     "calories": 600,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "vanilla-milkshake",
+   "name": "Vanilla Milkshake",
+   "category": "Treats & Milkshakes",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/treats/#vanilla-milkshake",
+   "sizes": [
+    {
+     "size": "Small",
+     "priceLow": 4.64,
+     "priceHigh": 4.89,
+     "calories": 580,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "strawberry-milkshake",
+   "name": "Strawberry Milkshake",
+   "category": "Treats & Milkshakes",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/treats/#strawberry-milkshake",
+   "sizes": [
+    {
+     "size": "Small",
+     "priceLow": 4.57,
+     "priceHigh": 4.89,
+     "calories": 560,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "frosted-lemonade",
+   "name": "Frosted Lemonade",
+   "category": "Treats & Milkshakes",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/item/frosted-lemonade/",
+   "sizes": [
+    {
+     "size": "Small",
+     "priceLow": 4.36,
+     "priceHigh": 4.69,
+     "calories": 350,
+     "proteinG": 7
+    }
+   ]
+  },
+  {
+   "slug": "frosted-coffee",
+   "name": "Frosted Coffee",
+   "category": "Treats & Milkshakes",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/treats/#frosted-coffee",
+   "sizes": [
+    {
+     "size": "Small",
+     "priceLow": 4.36,
+     "priceHigh": 4.69,
+     "calories": 230,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "lemonade",
+   "name": "Chick-fil-A Lemonade",
+   "category": "Drinks",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/drinks/#lemonade",
+   "sizes": [
+    {
+     "size": "Small",
+     "priceLow": 2.35,
+     "priceHigh": 2.79,
+     "calories": 190,
+     "proteinG": null
+    },
+    {
+     "size": "Medium",
+     "priceLow": 2.75,
+     "priceHigh": 2.95,
+     "calories": 260,
+     "proteinG": null
+    },
+    {
+     "size": "Large",
+     "priceLow": 3.19,
+     "priceHigh": 3.55,
+     "calories": 380,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "diet-lemonade",
+   "name": "Diet Lemonade",
+   "category": "Drinks",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/drinks/#diet-lemonade",
+   "sizes": [
+    {
+     "size": "Small",
+     "priceLow": 2.35,
+     "priceHigh": 2.79,
+     "calories": 40,
+     "proteinG": null
+    },
+    {
+     "size": "Medium",
+     "priceLow": 2.75,
+     "priceHigh": 2.95,
+     "calories": 60,
+     "proteinG": null
+    },
+    {
+     "size": "Large",
+     "priceLow": 3.19,
+     "priceHigh": 3.55,
+     "calories": 80,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "sunjoy",
+   "name": "Sunjoy (half tea, half lemonade)",
+   "category": "Drinks",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/drinks/#sunjoy",
+   "sizes": [
+    {
+     "size": "Small",
+     "priceLow": 2.35,
+     "priceHigh": 2.79,
+     "calories": 180,
+     "proteinG": null
+    },
+    {
+     "size": "Medium",
+     "priceLow": 2.75,
+     "priceHigh": 2.95,
+     "calories": 240,
+     "proteinG": null
+    },
+    {
+     "size": "Large",
+     "priceLow": 3.19,
+     "priceHigh": 3.55,
+     "calories": 350,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "sweet-tea",
+   "name": "Freshly-Brewed Sweet Tea",
+   "category": "Drinks",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/drinks/#sweet-tea",
+   "sizes": [
+    {
+     "size": "Small",
+     "priceLow": 1.99,
+     "priceHigh": 2.29,
+     "calories": 90,
+     "proteinG": null
+    },
+    {
+     "size": "Medium",
+     "priceLow": 2.35,
+     "priceHigh": 2.35,
+     "calories": 120,
+     "proteinG": null
+    },
+    {
+     "size": "Large",
+     "priceLow": 2.79,
+     "priceHigh": 2.89,
+     "calories": 170,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "unsweet-tea",
+   "name": "Unsweetened Iced Tea",
+   "category": "Drinks",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/drinks/#unsweet-tea",
+   "sizes": [
+    {
+     "size": "Small",
+     "priceLow": 1.99,
+     "priceHigh": 2.29,
+     "calories": 0,
+     "proteinG": null
+    },
+    {
+     "size": "Medium",
+     "priceLow": 2.29,
+     "priceHigh": 2.35,
+     "calories": 0,
+     "proteinG": null
+    },
+    {
+     "size": "Large",
+     "priceLow": 2.79,
+     "priceHigh": 2.89,
+     "calories": 0,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "soft-drink",
+   "name": "Fountain Soft Drink",
+   "category": "Drinks",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/drinks/#soft-drink",
+   "sizes": [
+    {
+     "size": "Small",
+     "priceLow": 2.29,
+     "priceHigh": 2.29,
+     "calories": 130,
+     "proteinG": null
+    },
+    {
+     "size": "Medium",
+     "priceLow": 2.35,
+     "priceHigh": 2.35,
+     "calories": 170,
+     "proteinG": null
+    },
+    {
+     "size": "Large",
+     "priceLow": 2.99,
+     "priceHigh": 2.99,
+     "calories": 250,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "caramel-cream-cold-brew",
+   "name": "Caramel Cream Cold Brew",
+   "category": "Drinks",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/drinks/#caramel-cream-cold-brew",
+   "sizes": [
+    {
+     "size": "Regular",
+     "priceLow": 4.69,
+     "priceHigh": 4.79,
+     "calories": null,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "iced-coffee",
+   "name": "Iced Coffee",
+   "category": "Drinks",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/drinks/#iced-coffee",
+   "sizes": [
+    {
+     "size": "Regular",
+     "priceLow": 3.19,
+     "priceHigh": 4.09,
+     "calories": 200,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "hot-coffee",
+   "name": "Hot Coffee",
+   "category": "Drinks",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/drinks/#hot-coffee",
+   "sizes": [
+    {
+     "size": "Regular",
+     "priceLow": 2.15,
+     "priceHigh": 2.25,
+     "calories": 0,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "bottled-water",
+   "name": "Bottled Water",
+   "category": "Drinks",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/drinks/#bottled-water",
+   "sizes": [
+    {
+     "size": "Bottle",
+     "priceLow": 1.99,
+     "priceHigh": 2.19,
+     "calories": 0,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "milk",
+   "name": "1% Milk",
+   "category": "Drinks",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/drinks/#milk",
+   "sizes": [
+    {
+     "size": "Carton",
+     "priceLow": 1.75,
+     "priceHigh": 1.75,
+     "calories": 90,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "apple-juice",
+   "name": "Apple Juice",
+   "category": "Drinks",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/drinks/#apple-juice",
+   "sizes": [
+    {
+     "size": "Box",
+     "priceLow": 2.15,
+     "priceHigh": 2.15,
+     "calories": 35,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "chick-fil-a-sauce",
+   "name": "Chick-fil-A Sauce",
+   "category": "Sauces",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/sauces/#chick-fil-a-sauce",
+   "sizes": [
+    {
+     "size": "1 oz cup",
+     "priceLow": 0,
+     "priceHigh": 0.35,
+     "calories": 140,
+     "proteinG": null
+    },
+    {
+     "size": "8 oz bottle",
+     "priceLow": 3.25,
+     "priceHigh": 3.79,
+     "calories": null,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "spicy-chick-fil-a-sauce",
+   "name": "Spicy Chick-fil-A Sauce",
+   "category": "Sauces",
+   "status": "core",
+   "note": "New permanent sauce from November 16, 2026, the first new sauce since 2016.",
+   "url": "https://chick-fil-a-menu.github.io/sauces/#spicy-chick-fil-a-sauce",
+   "sizes": [
+    {
+     "size": "1 oz cup",
+     "priceLow": 0,
+     "priceHigh": 0.35,
+     "calories": null,
+     "proteinG": null
+    },
+    {
+     "size": "8 oz bottle",
+     "priceLow": 3.25,
+     "priceHigh": 3.79,
+     "calories": null,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "polynesian-sauce",
+   "name": "Polynesian Sauce",
+   "category": "Sauces",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/sauces/#polynesian-sauce",
+   "sizes": [
+    {
+     "size": "1 oz cup",
+     "priceLow": 0,
+     "priceHigh": 0.35,
+     "calories": 110,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "garden-herb-ranch",
+   "name": "Garden Herb Ranch",
+   "category": "Sauces",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/sauces/#garden-herb-ranch",
+   "sizes": [
+    {
+     "size": "1 oz cup",
+     "priceLow": 0,
+     "priceHigh": 0.35,
+     "calories": 140,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "honey-mustard",
+   "name": "Honey Mustard",
+   "category": "Sauces",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/sauces/#honey-mustard",
+   "sizes": [
+    {
+     "size": "1 oz cup",
+     "priceLow": 0,
+     "priceHigh": 0.35,
+     "calories": 50,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "barbeque-sauce",
+   "name": "Barbeque Sauce",
+   "category": "Sauces",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/sauces/#barbeque-sauce",
+   "sizes": [
+    {
+     "size": "1 oz cup",
+     "priceLow": 0,
+     "priceHigh": 0.35,
+     "calories": 45,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "honey-roasted-bbq",
+   "name": "Honey Roasted BBQ",
+   "category": "Sauces",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/sauces/#honey-roasted-bbq",
+   "sizes": [
+    {
+     "size": "1 oz cup",
+     "priceLow": 0,
+     "priceHigh": 0.35,
+     "calories": 60,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "sweet-spicy-sriracha",
+   "name": "Sweet & Spicy Sriracha",
+   "category": "Sauces",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/sauces/#sweet-spicy-sriracha",
+   "sizes": [
+    {
+     "size": "1 oz cup",
+     "priceLow": 0,
+     "priceHigh": 0.35,
+     "calories": 45,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "zesty-buffalo",
+   "name": "Zesty Buffalo",
+   "category": "Sauces",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/sauces/#zesty-buffalo",
+   "sizes": [
+    {
+     "size": "1 oz cup",
+     "priceLow": 0,
+     "priceHigh": 0.35,
+     "calories": 25,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "nugget-tray",
+   "name": "Nugget Tray",
+   "category": "Catering",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/catering/#nugget-tray",
+   "sizes": [
+    {
+     "size": "Small, 64 ct",
+     "priceLow": 37,
+     "priceHigh": 52,
+     "calories": null,
+     "proteinG": null
+    },
+    {
+     "size": "Medium, 120 ct",
+     "priceLow": 65,
+     "priceHigh": 94,
+     "calories": null,
+     "proteinG": null
+    },
+    {
+     "size": "Large, 200 ct",
+     "priceLow": 107,
+     "priceHigh": 153.5,
+     "calories": null,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "strip-tray",
+   "name": "Chick-n-Strips Tray",
+   "category": "Catering",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/catering/#strip-tray",
+   "sizes": [
+    {
+     "size": "Small, 24 ct",
+     "priceLow": 41.5,
+     "priceHigh": 52,
+     "calories": null,
+     "proteinG": null
+    },
+    {
+     "size": "Medium, 45 ct",
+     "priceLow": 62.5,
+     "priceHigh": 94,
+     "calories": null,
+     "proteinG": null
+    },
+    {
+     "size": "Large, 75 ct",
+     "priceLow": 107,
+     "priceHigh": 153.5,
+     "calories": null,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "chick-n-minis-tray",
+   "name": "Chick-n-Minis Tray",
+   "category": "Catering",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/catering/#chick-n-minis-tray",
+   "sizes": [
+    {
+     "size": "20 minis",
+     "priceLow": 28,
+     "priceHigh": 34,
+     "calories": null,
+     "proteinG": null
+    },
+    {
+     "size": "40 minis",
+     "priceLow": 53,
+     "priceHigh": 65,
+     "calories": null,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "fruit-tray",
+   "name": "Fruit Tray",
+   "category": "Catering",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/catering/#fruit-tray",
+   "sizes": [
+    {
+     "size": "Small, serves 12",
+     "priceLow": 34,
+     "priceHigh": 48.5,
+     "calories": null,
+     "proteinG": null
+    },
+    {
+     "size": "Large, serves 26",
+     "priceLow": 63,
+     "priceHigh": 96,
+     "calories": null,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "garden-salad-tray",
+   "name": "Garden Salad Tray",
+   "category": "Catering",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/catering/#garden-salad-tray",
+   "sizes": [
+    {
+     "size": "Small, serves 5",
+     "priceLow": 17,
+     "priceHigh": 28,
+     "calories": null,
+     "proteinG": null
+    },
+    {
+     "size": "Large, serves 10",
+     "priceLow": 34,
+     "priceHigh": 51.5,
+     "calories": null,
+     "proteinG": null
+    }
+   ]
+  },
+  {
+   "slug": "mac-and-cheese-tray",
+   "name": "Mac & Cheese Tray",
+   "category": "Catering",
+   "status": "core",
+   "url": "https://chick-fil-a-menu.github.io/catering/#mac-and-cheese-tray",
+   "sizes": [
+    {
+     "size": "Small, serves 10",
+     "priceLow": 36,
+     "priceHigh": 52.5,
+     "calories": null,
+     "proteinG": null
+    },
+    {
+     "size": "Large, serves 20",
+     "priceLow": 68,
+     "priceHigh": 101.5,
+     "calories": null,
+     "proteinG": null
+    }
+   ]
+  }
+ ]
+}
